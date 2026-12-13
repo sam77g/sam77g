@@ -66,7 +66,7 @@ Sou desenvolvedor frontend e estudante do 2º semestre de Análise e Desenvolvim
 <div align="center">
 
 ![Streak](https://github-readme-streak-stats.herokuapp.com/?user=sam77g&theme=transparent&hide_border=true)
-
+[![GitHub Stats](https://github-stats-extended.vercel.app/api/top-langs?username=sam77g&langs_count=4&theme=transparent)](https://github-stats-extended.vercel.app/api/top-langs?username=sam77g&langs_count=4&theme=transparent)
 
 </div>
 
