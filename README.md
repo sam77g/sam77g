@@ -53,8 +53,6 @@ Sou desenvolvedor frontend e estudante do 2º semestre de Análise e Desenvolvim
 ### Banco de dados
 [![My Skills](https://skillicons.dev/icons?i=mysql,postgres,supabase)](https://skillicons.dev)
 
-### Design e UI/UX
-[![My Skills](https://skillicons.dev/icons?i=figma,ai,ps)](https://skillicons.dev)
 
 ### Infraestrutura
 [![My Skills](https://skillicons.dev/icons?i=docker,linux,windows)](https://skillicons.dev)
