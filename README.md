@@ -18,7 +18,7 @@ Construo interfaces e sistemas funcionais, do layout ao backend, aprendendo na p
 
 ## Sobre mim
 
-Sou desenvolvedor frontend e estudante do 2º semestre de Análise e Desenvolvimento de Sistemas. Gosto de transformar ideias em produtos funcionais: interfaces responsivas, aplicações web, PWAs e sistemas com backend próprio.
+Sou desenvolvedor frontend e estudante do 3º semestre de Análise e Desenvolvimento de Sistemas. Gosto de transformar ideias em produtos funcionais: interfaces responsivas, aplicações web, PWAs e sistemas com backend próprio.
 
 - Foco em **frontend**, com experiência em **backend** (Node.js, Python) e banco de dados
 - Entusiasta de **open source** e **Linux**
